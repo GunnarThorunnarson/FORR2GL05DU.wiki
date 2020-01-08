@@ -8,11 +8,11 @@
 1. Hvað er líkt og ólíkt með game object og prefab? 
 1. Hvað er tags og layers? 
 1. Útskýrðu stuttlega hlutverk eftirfarandi glugga/svæði í Unity: 
-  1. Scene view 
-  1. Game view 
-  1. Project 
-  1. Hierarchy 
-  1. Inspector 
+   1. Scene view 
+   1. Game view 
+   1. Project 
+   1. Hierarchy 
+   1. Inspector 
 
 #### Fylgdu How to make a Video Game in Unity tutorial (12 myndbönd)
 https://www.youtube.com/watch?v=IlKaB1etrik 
