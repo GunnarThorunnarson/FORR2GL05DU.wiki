@@ -1,3 +1,5 @@
+Í vinnslu!
+
 #### (3.5%) Spurningar 
 
 1. Hvað er leikjavél? Berðu saman tvær leikjavélar, t.d. Unity og Unreal 
