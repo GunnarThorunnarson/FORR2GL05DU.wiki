@@ -15,8 +15,7 @@
 
 <br>
 
-#### (6.5%) [Fylgdu How to make a Video Game in Unity tutorial (12 myndbönd)] 
-(https://www.youtube.com/watch?v=IlKaB1etrik)
+#### (6.5%) [Fylgdu How to make a Video Game in Unity tutorial (12 myndbönd)](https://www.youtube.com/watch?v=IlKaB1etrik)
 
 **Gerðu eftirfarandi breytingar**
 * væntanlegt
