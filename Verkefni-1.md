@@ -14,10 +14,11 @@
    1. Inspector 
 
 <br>
-#### Fylgdu How to make a Video Game in Unity tutorial (12 myndbönd) (6.5%)
-https://www.youtube.com/watch?v=IlKaB1etrik <br>
 
-Gerðu eftirfarandi breytingar
+#### Fylgdu How to make a Video Game in Unity tutorial (12 myndbönd) (6.5%)
+https://www.youtube.com/watch?v=IlKaB1etrik <br><br>
+
+**Gerðu eftirfarandi breytingar**
 * væntanlegt
 * væntanlegt
 * væntanlegt
