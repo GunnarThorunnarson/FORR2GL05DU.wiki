@@ -13,8 +13,9 @@
    1. Hierarchy 
    1. Inspector 
 
+<br>
 **Fylgdu How to make a Video Game in Unity tutorial (12 myndbönd) (6.5%)**
-https://www.youtube.com/watch?v=IlKaB1etrik <br><br>
+https://www.youtube.com/watch?v=IlKaB1etrik <br>
 
 Gerðu eftirfarandi breytingar
 * væntanlegt
