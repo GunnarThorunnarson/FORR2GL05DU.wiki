@@ -1,4 +1,4 @@
-#### Spurningar (3.5%)
+**Spurningar (3.5%)**
 
 1. Hvað er leikjavél? Berðu saman tvær leikjavélar, t.d. Unity og Unreal 
 1. Útskýrðu e. GameLoop í leikjagerð í Unity. 
@@ -13,7 +13,7 @@
    1. Hierarchy 
    1. Inspector 
 
-#### Fylgdu How to make a Video Game in Unity tutorial (12 myndbönd) 6.5%
+**Fylgdu How to make a Video Game in Unity tutorial (12 myndbönd) (6.5%)**
 https://www.youtube.com/watch?v=IlKaB1etrik <br>
 **Gerðu eftirfarandi breytingar**
 * væntanlegt
