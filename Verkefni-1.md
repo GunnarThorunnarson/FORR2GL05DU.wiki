@@ -20,6 +20,7 @@
 * [Hvernig skriftur er keyrðar í Unity](https://docs.unity3d.com/Manual/ExecutionOrder.html)
 
 <br>
+
 ### (6.5%) Einfaldur leikur
 Fylgdu [How to make a Video Game in Unity](https://www.youtube.com/watch?v=IlKaB1etrik)
 sem er tutorial (12 myndbönd).<br>
