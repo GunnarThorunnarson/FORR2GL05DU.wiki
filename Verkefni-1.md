@@ -1,6 +1,6 @@
 ### (3.5%) Spurningar 
 
-1. Hvað er leikjavél? Berðu saman einnig tvær leikjavélar, t.d. Unity og Unreal 
+1. Hvað er leikjavél?
 1. Útskýrðu e. GameLoop í Unity. 
 1. Hvað er e. asset? Nefndu algengar tegundir.
 1. Hvað er e. game object og hvernig tengist það e. components í e. Inspector?
