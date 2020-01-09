@@ -1,4 +1,4 @@
-#### (3.5%) Spurningar 
+### (3.5%) Spurningar 
 
 1. Hvað er leikjavél? Berðu saman einnig tvær leikjavélar, t.d. Unity og Unreal 
 1. Útskýrðu e. GameLoop í Unity. 
@@ -20,7 +20,7 @@
 * [Kóðasýnidæmi, gameloop föll (myndband frá 25:30 - 31:00)](https://learn.unity.com/tutorial/coding-in-unity-for-the-absolute-beginner#5cf19e6dedbc2a38d6e996c2)
 * [Hvernig skriftur er keyrðar í Unity](https://docs.unity3d.com/Manual/ExecutionOrder.html)
 
-#### (6.5%) Einfaldur leikur
+### (6.5%) Einfaldur leikur
 Fylgdu [How to make a Video Game in Unity](https://www.youtube.com/watch?v=IlKaB1etrik)
 sem er tutorial (12 myndbönd).<br>
 
