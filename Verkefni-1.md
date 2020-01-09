@@ -41,7 +41,7 @@ sem er tutorial (12 myndbönd).<br>
   * [About wikis](https://help.github.com/en/articles/about-wikis)
   * [Markdown](https://guides.github.com/features/mastering-markdown/)
 
-* Búðu til skjámyndbandsupptaka af leikjaspilun t.d. https://screencast-o-matic.com/ og settu tengil á myndbandið sem er hýst á e. youtube í wiki. 
+* Búðu til skjámyndbandsupptaka af leikjaspilun t.d. með https://screencast-o-matic.com/ hýst á youtube og settu tengil á myndbandið í wiki. 
 
 <br>
 
