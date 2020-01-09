@@ -37,7 +37,7 @@ sem er tutorial (12 myndbönd).<br>
 * Búðu til Github repository fyrir áfangann sem inniheldur gögn (kóða, grafík og aðrar skrár).
 * Búðu til síðu í wiki sem inniheldur spuringar og svör.
 
-  * [Myndband](https://www.youtube.com/watch?v=4B0XNThjO0E)
+  * [Að búa til wiki (myndband)](https://www.youtube.com/watch?v=4B0XNThjO0E)
   * [About wikis](https://help.github.com/en/articles/about-wikis)
   * [Markdown](https://guides.github.com/features/mastering-markdown/)
 
