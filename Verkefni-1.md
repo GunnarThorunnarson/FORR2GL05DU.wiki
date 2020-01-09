@@ -28,8 +28,8 @@ sem er tutorial (12 myndbönd).<br>
 **Gerðu eftirfarandi breytingar á leiknum**
 * allur texti sem birtist á að vera á íslensku.
 * notaðu prefabs.
-* Notaðu möppur fyrir skipulag; material, scenes, prefabs.
-* Skrifaðu íslenskar athugasemdir (e. comments) fyrir allar skriftur (C#) í leiknum.
+* búðu til möppur fyrir; material, scenes, prefabs.
+* skrifaðu íslenskar athugasemdir (e. comments) fyrir allar skriftur (C#) í leiknum.
 
 <br>
 
