@@ -12,7 +12,6 @@
    1. Project 
    1. Hierarchy 
    1. Inspector 
-<br>
 
 #### Bjargir
 * [Unity Manual](https://docs.unity3d.com/Manual/UnityOverview.html)
@@ -20,6 +19,7 @@
 * [Kóðasýnidæmi, gameloop föll (myndband frá 25:30 - 31:00)](https://learn.unity.com/tutorial/coding-in-unity-for-the-absolute-beginner#5cf19e6dedbc2a38d6e996c2)
 * [Hvernig skriftur er keyrðar í Unity](https://docs.unity3d.com/Manual/ExecutionOrder.html)
 
+<br>
 ### (6.5%) Einfaldur leikur
 Fylgdu [How to make a Video Game in Unity](https://www.youtube.com/watch?v=IlKaB1etrik)
 sem er tutorial (12 myndbönd).<br>
