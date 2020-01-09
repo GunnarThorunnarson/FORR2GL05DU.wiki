@@ -14,7 +14,7 @@
    1. Inspector 
 <br>
 
-**Bjargir**
+#### Bjargir
 * [Unity Manual](https://docs.unity3d.com/Manual/UnityOverview.html)
 * [Hvað er leikjavél?](https://unity3d.com/what-is-a-game-engine#getstartedpage)
 * [Kóðasýnidæmi, gameloop föll (myndband frá 25:30 - 31:00)](https://learn.unity.com/tutorial/coding-in-unity-for-the-absolute-beginner#5cf19e6dedbc2a38d6e996c2)
