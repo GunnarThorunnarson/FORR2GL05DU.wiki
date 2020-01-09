@@ -1,5 +1,3 @@
-Í vinnslu!
-
 #### (3.5%) Spurningar 
 
 1. Hvað er leikjavél? Berðu saman tvær leikjavélar, t.d. Unity og Unreal 
@@ -17,10 +15,22 @@
 
 <br>
 
-#### (6.5%) [Fylgdu ,,How to make a Video Game in Unity" tutorial (12 myndbönd)](https://www.youtube.com/watch?v=IlKaB1etrik)
+#### (6.5%) Leikur
+Fylgdu [How to make a Video Game in Unity](https://www.youtube.com/watch?v=IlKaB1etrik)
+sem er tutorial (12 myndbönd).<br>
 
-**Gerðu eftirfarandi breytingar á leik**
-* Allur texti sem birtist á að vera á íslensku.
+**Gerðu eftirfarandi breytingar á leiknum**
+* allur texti sem birtist á að vera á íslensku.
 * notaðu prefabs.
 * Notaðu möppur fyrir skipulag; material, scenes, prefabs.
-* Skrifaðu íslenskar e. comments fyrir allar skriftur í leiknum.
+* Skrifaðu íslenskar athugasemdir (e. comments) fyrir allar skriftur (C#) í leiknum.
+
+#### Uppsetning og frágangur á verkefni 1
+* Búðu til Github repository fyrir áfangann sem inniheldur gögn (kóða, grafík og aðrar skrár).
+* Búðu til síðu í wiki sem inniheldur spuringar og svör.
+* Búðu til skjámyndbandsupptaka af leikjaspilun t.d. https://screencast-o-matic.com/ og settu tengil á myndbandið sem er hýst á e. youtube í wiki. 
+
+#### Námsmat og skil
+* Verkefni 1 gildir 10% af heidlareinkunn.
+* Gefið er hálft fyrir ófullnægjandi svar eða lausn.
+* Skilaðu í Innu smellanlegan tengil á Github repository sem inniheldur Verkefni 1.
