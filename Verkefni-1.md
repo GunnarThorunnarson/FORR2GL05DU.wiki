@@ -19,6 +19,11 @@
 * [Kóðasýnidæmi, gameloop föll (myndband frá 25:30 - 31:00)](https://learn.unity.com/tutorial/coding-in-unity-for-the-absolute-beginner#5cf19e6dedbc2a38d6e996c2)
 * [Hvernig skriftur eru keyrðar í Unity](https://docs.unity3d.com/Manual/ExecutionOrder.html)
 
+<!--
+#### Unity umhverfið og gluggar
+* [Interactive Tutorials: Fyrstu skrefin í Unity umhverfinu)](https://learn.unity.com/tutorial/interactive-tutorials-introductory-lessons)
+* [Using the Unity Interface](https://learn.unity.com/tutorial/using-the-unity-interface)
+-->
 <br>
 
 ### (6.5%) Einfaldur leikur
