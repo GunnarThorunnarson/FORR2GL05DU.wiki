@@ -10,4 +10,8 @@
 
 #### Unity
 * [Umhverfi og uppsetning]()
+* [Skriftur]()
+* [Assets]()
+* [3D leikjagerð]()
+* [2D leikjagerð]()
 -->
