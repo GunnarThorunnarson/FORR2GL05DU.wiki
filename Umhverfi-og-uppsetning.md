@@ -1,8 +1,7 @@
 
 ### Að setja upp Unity _(fartölv/heimatölva)_
 
-1. [Unity Manual: Getting Started]
-(https://docs.unity3d.com/2018.4/Documentation/Manual/UnityBasics.html)
+1. [Unity Manual: Getting Started](https://docs.unity3d.com/2018.4/Documentation/Manual/UnityBasics.html)
 
 1. Sæktu (e. download) og settu upp (e. install) [Unity Hub](https://unity3d.com/get-unity/download?_ga=2.82388629.2065730960.1578994954-572713183.1575837559)
 
