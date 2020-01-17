@@ -1,11 +1,16 @@
 <!--
-### Leikjagerð í Unity
+### Leikjagerð (e. Gameplay) í Unity
 
 * [User Manual: Creating Gameplay](https://docs.unity3d.com/2018.4/Documentation/Manual/CreatingGameplay.html)
+* [Essential Unity Concepts; Game objects, prefabs, tags, layers (15 mín)] (https://learn.unity.com/tutorial/essential-unity-concepts#)
 
-* Essential Unity Concepts: gameobjects, prefabs, tags, layers (https://learn.unity.com/tutorial/essential-unity-concepts#)
+#### 3D Grunnatriði
+* [Unity 101: 5 ways to move Unity3D Objects (youtube: 7 mín)](https://www.youtube.com/watch?v=tNtOcDryKv4)
+* [How To Shoot Bullets in Unity 3D (youtube: 5:38 mín)](https://www.youtube.com/watch?v=DtT8Jnz56DY&t=3s)
 
-* Braceys myndböndin 12 (tutorial)
+<br> _meira væntanlegt_
+
+<!--
 
 ### Unity curriculum
 
