@@ -6,11 +6,14 @@
 
 #### 3D Grunnatriði
 * [Unity 101: 5 ways to move Unity3D Objects (youtube: 7 mín)](https://www.youtube.com/watch?v=tNtOcDryKv4)
+
+#### 3D leikjagerð
 * [How To Shoot Bullets in Unity 3D (youtube: 5:38 mín)](https://www.youtube.com/watch?v=DtT8Jnz56DY&t=3s)
+* [Easy way to control your Unity3D weapon firing direction](https://www.youtube.com/watch?v=1JdalnhmpXI)
 
 <br> _meira væntanlegt_
 
-<!--
+
 
 ### Unity curriculum
 
