@@ -35,6 +35,7 @@
   * _í Unity Hub -> Learn -> Projects -> FPS Microgame -> Download Project_ 
 
   * [Getting Started with Unity](https://learn.unity.com/course/getting-started-with-unity)
+-->
 
 ### Að vista verkefni (leiðir)
 
