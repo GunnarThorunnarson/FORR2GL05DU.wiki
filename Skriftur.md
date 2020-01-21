@@ -12,9 +12,3 @@
 #### Leikir: Tutorials með áherslu á C# útskýringum
 * [Roll-a-ball (1:25 klst)](https://learn.unity.com/project/roll-a-ball-tutorial?courseId=5c61706dedbc2a324a9b022d)
 -->
-<!--
-#### Kennari skoða nánar:
-* [Recorded Video Session: Text Adventure Game Part 1 (1:20 klst)](https://learn.unity.com/tutorial/recorded-video-session-text-adventure-game-part-1?courseId=5c61706dedbc2a324a9b022d#)
-* [Recorded Video Session: Text Adventure Game Part 2 (1:20)](https://learn.unity.com/tutorial/recorded-video-session-text-adventure-game-part-2?courseId=5c61706dedbc2a324a9b022d)
-
--->
