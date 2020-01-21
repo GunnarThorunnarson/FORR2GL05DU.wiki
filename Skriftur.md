@@ -9,6 +9,6 @@
 * [Beginner Scripting: Tutorials (2:45 klst)](https://learn.unity.com/project/beginner-gameplay-scripting)
 * [Intermediate Scripting (1:30 klst)](https://learn.unity.com/project/intermediate-gameplay-scripting)
 
-### Leikir: Tutorials með áherslu á C# útskýringum
+#### Leikir: Tutorials með áherslu á C# útskýringum
 * [Roll-a-ball (1:25 klst)](https://learn.unity.com/project/roll-a-ball-tutorial?courseId=5c61706dedbc2a324a9b022d)
 -->
