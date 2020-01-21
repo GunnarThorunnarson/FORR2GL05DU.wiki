@@ -23,7 +23,7 @@
 <br>
 
 ### (6.5%) Einfaldur leikur
-Fylgdu [How to make a Video Game in Unity](https://www.youtube.com/watch?v=IlKaB1etrik)
+Fylgdu [How to make a Video Game in Unity](https://www.youtube.com/playlist?list=PLPV2KyIb3jR53Jce9hP7G5xC4O9AgnOuL)
 sem er tutorial (12 myndbönd).<br>
 
 **Gerðu eftirfarandi breytingar á leiknum**
