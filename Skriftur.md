@@ -5,7 +5,7 @@
 * [Unity Manual 2018.4: Scripting](https://docs.unity3d.com/2018.4/Documentation/Manual/ScriptingSection.html)
 * [Coding in C# in Unity for beginners (stutt yfirlit)](https://unity3d.com/learning-c-sharp-in-unity-for-beginners#getstartedpage)
 
-#### Málfræði: Tutorials
+#### C# málfræði: Tutorials
 * [Beginner Scripting: Tutorials (2:45 klst)](https://learn.unity.com/project/beginner-gameplay-scripting)
 * [Intermediate Scripting (1:30 klst)](https://learn.unity.com/project/intermediate-gameplay-scripting)
 
