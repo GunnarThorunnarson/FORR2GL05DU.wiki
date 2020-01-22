@@ -11,9 +11,9 @@
 
 #### Unity
 * [Umhverfi og uppsetning](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Uppsetning-og-umhverfi)
+* [Skriftur](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Skriftur)
 <!--
 * [Grunnatriði í leikjagerð](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Leikjager%C3%B0-%C3%AD-Unity)
-* [Skriftur]()
 * [3D leikjagerð]()
 * [2D leikjagerð]()
 * [Assets]()
