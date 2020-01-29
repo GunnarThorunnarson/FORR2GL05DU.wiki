@@ -2,8 +2,8 @@
 
 #### Verkefni
 * [Verkefni 1](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Verkefni-1)
+* [Verkefni 2](https://github.com/GunnarThorunnarson/FORR2GL05DU/blob/master/verkefni/V2V2020.pdf)
 <!--
-* [Verkefni 2]()
 * [Verkefni 3]()
 * [Verkefni 4]()
 * [Verkefni 5]()
