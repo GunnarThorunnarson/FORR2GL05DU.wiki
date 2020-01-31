@@ -1,7 +1,7 @@
 ### Leikjagerð (e. Gameplay) í Unity (_í vinnslu_)
 
 * [User Manual: Creating Gameplay](https://docs.unity3d.com/2018.4/Documentation/Manual/CreatingGameplay.html)
-* [Essential Unity Concepts; Game objects, prefabs, tags, layers (15 mín)] (https://learn.unity.com/tutorial/essential-unity-concepts#)
+* [Essential Unity Concepts; Game objects, prefabs, tags, layers (15 mín)](https://learn.unity.com/tutorial/essential-unity-concepts#)
 
 #### 3D Grunnatriði
 
