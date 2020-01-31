@@ -1,5 +1,4 @@
-<!--
-### Leikjagerð (e. Gameplay) í Unity
+### Leikjagerð (e. Gameplay) í Unity (_í vinnslu_)
 
 * [User Manual: Creating Gameplay](https://docs.unity3d.com/2018.4/Documentation/Manual/CreatingGameplay.html)
 * [Essential Unity Concepts; Game objects, prefabs, tags, layers (15 mín)] (https://learn.unity.com/tutorial/essential-unity-concepts#)
@@ -14,10 +13,11 @@
 * [Easy way to control your Unity3D weapon firing direction (5:03 mín)](https://www.youtube.com/watch?v=1JdalnhmpXI)
 * [GRENADE / BOMB in Unity (14:40 mín)](https://www.youtube.com/watch?v=BYL6JtUdEY0)
 
+
 <br> _meira væntanlegt_
 
 
-
+<!--
 ### Unity curriculum
 
 * [Create with Code - Teacher Training (55 mín)](https://learn.unity.com/course/create-with-code-teacher-training) 
