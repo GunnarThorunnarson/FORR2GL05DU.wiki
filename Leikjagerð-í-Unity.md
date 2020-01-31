@@ -3,12 +3,9 @@
 * [User Manual: Creating Gameplay](https://docs.unity3d.com/2018.4/Documentation/Manual/CreatingGameplay.html)
 * [Essential Unity Concepts; Game objects, prefabs, tags, layers (15 mín)](https://learn.unity.com/tutorial/essential-unity-concepts#)
 
-#### 3D Grunnatriði
-
-* [Unity 101: 5 ways to move Unity3D Objects (youtube: 7 mín)](https://www.youtube.com/watch?v=tNtOcDryKv4)
-
 #### 3D leikjagerð
 
+* [Unity 101: 5 ways to move Unity3D Objects (youtube: 7 mín)](https://www.youtube.com/watch?v=tNtOcDryKv4)
 * [How To Shoot Bullets in Unity 3D (5:38 mín)](https://www.youtube.com/watch?v=DtT8Jnz56DY&t=3s)
 * [Easy way to control your Unity3D weapon firing direction (5:03 mín)](https://www.youtube.com/watch?v=1JdalnhmpXI)
 * [GRENADE / BOMB in Unity (14:40 mín)](https://www.youtube.com/watch?v=BYL6JtUdEY0)
