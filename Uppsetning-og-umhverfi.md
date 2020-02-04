@@ -45,6 +45,10 @@
 1. Nota GitHub [How to Git with Unity](https://thoughtbot.com/blog/how-to-git-with-unity)
 1. Setja upp eigin Git eða Backup miðlara.  
 
+### Builds
+
+* [WebGL (væntanlegt)]()
+
 <!--
 ### Forritunarumhverfi
 
