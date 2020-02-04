@@ -52,10 +52,10 @@
 <!--
 * [GitHub Release ()]()
 * [GitHub Pages]()
---!
+-->
 
 
-### Forritunarumhverfi og -ritlar
+### Forritunarumhverfi og ritlar
 
    * Visual Studio IDE kemur með þegar Unity er sett upp og er með Unity og C# stuðning
    * [VS Code og Unity stuðningur](https://code.visualstudio.com/docs/other/unity)
