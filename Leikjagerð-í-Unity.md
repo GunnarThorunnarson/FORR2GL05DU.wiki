@@ -10,10 +10,7 @@
 * [Easy way to control your Unity3D weapon firing direction (5:03 mín)](https://www.youtube.com/watch?v=1JdalnhmpXI)
 * [GRENADE / BOMB in Unity (14:40 mín)](https://www.youtube.com/watch?v=BYL6JtUdEY0)
 
-#### Ýmsar skriftur
-[Að hreyfa character - CharController.cs](https://github.com/GunnarThorunnarson/FORR2GL05DU/blob/master/skriftur/CharController.cs)
 
-<br><br>  _meira væntanlegt_
 
 
 <!--
