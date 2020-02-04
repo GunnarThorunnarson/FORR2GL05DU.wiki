@@ -54,16 +54,11 @@
 * [GitHub Pages]()
 --!
 
-<!--
-### Forritunarumhverfi
 
-#### Visual Studio IDE 
+### Forritunarumhverfi og -ritlar
 
-   * punktar(væntanlegt)
-   
-#### Að nota Visual Studio Editor (ekki Visual Studio IDE)
+   * Visual Studio IDE kemur með þegar Unity er sett upp og er með Unity og C# stuðning
+   * [VS Code og Unity stuðningur](https://code.visualstudio.com/docs/other/unity)
 
-   * punktar(væntanlegt)
 
--->
 
