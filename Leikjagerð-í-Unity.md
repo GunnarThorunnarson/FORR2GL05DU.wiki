@@ -1,11 +1,11 @@
 (_í vinnslu_)
 
-#### Grunnatriðin í leikjagerð (e. gameplay) 
+## Grunnatriðin í leikjagerð (e. gameplay) 
 
 * [User Manual: Creating Gameplay](https://docs.unity3d.com/2018.4/Documentation/Manual/CreatingGameplay.html)
 * [Essential Unity Concepts; Game objects, prefabs, tags, layers (15 mín)](https://learn.unity.com/tutorial/essential-unity-concepts#)
 
-### 3D leikjagerð
+## 3D leikjagerð
 #### Myndbönd
 
 * [Unity 101: 5 ways to move Unity3D Objects (youtube: 7 mín)](https://www.youtube.com/watch?v=tNtOcDryKv4)
