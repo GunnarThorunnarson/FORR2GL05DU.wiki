@@ -1,4 +1,10 @@
 
+#### Unity Leikjavélin
+
+* [Game engines — how do they work?](https://unity3d.com/what-is-a-game-engine#getstartedpage)
+* [Script lifecycle overview](https://docs.unity3d.com/Manual/ExecutionOrder.html)
+
+
 ### Að setja upp Unity _(fartölv/heimatölva)_
 
 1. [Unity Manual: Getting Started](https://docs.unity3d.com/2018.4/Documentation/Manual/UnityBasics.html)
@@ -17,7 +23,7 @@
      
    * Passaðu að hafa sömu útgáfu í öllum tölvum sem þú vinnur í.
    
- 
+
 ### Unity umhverfið og gluggar 
 
 1. [Unity Manual: Learning the interface (yfirlit](https://docs.unity3d.com/2018.4/Documentation/Manual/LearningtheInterface.html)
@@ -60,5 +66,7 @@
    * Visual Studio IDE kemur með þegar Unity er sett upp og er með Unity og C# stuðning
    * [VS Code og Unity stuðningur](https://code.visualstudio.com/docs/other/unity)
 
+### Github
 
+* [Creating releases in Github](https://help.github.com/en/github/administering-a-repository/creating-releases)
 
