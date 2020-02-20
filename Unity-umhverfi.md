@@ -5,7 +5,7 @@
 * [Script lifecycle overview](https://docs.unity3d.com/Manual/ExecutionOrder.html)
 
 
-### Unity umhverfið og gluggar 
+### Unity gluggar og tól
 
 1. [Unity Manual: Learning the interface (yfirlit](https://docs.unity3d.com/2018.4/Documentation/Manual/LearningtheInterface.html)
 
