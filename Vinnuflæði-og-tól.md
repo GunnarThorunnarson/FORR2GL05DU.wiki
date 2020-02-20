@@ -1,10 +1,10 @@
 
-## Að vista Unity verkefni 
-1. Í tölvunni (muna að gera afrit)
-1. Í skýinu (1GB frítt) með Unity Collaborate sem er hluti af [Unity Team](https://unity3d.com/get-teams?_ga=2.113519236.2065730960.1578994954-572713183.1575837559) 
+## Að vista Unity Project (leiðir)
+
+* Í tölvunni (gamla leiðin, muna að gera afrit)
+* Í skýinu (1GB frítt) með Unity Collaborate sem er hluti af [Unity Team](https://unity3d.com/get-teams?_ga=2.113519236.2065730960.1578994954-572713183.1575837559) 
    * [Unity Manual: Unity Collaborate](https://docs.unity3d.com/2018.4/Documentation/Manual/UnityCollaborate.html)
-1. Nota GitHub [How to Git with Unity](https://thoughtbot.com/blog/how-to-git-with-unity)
-1. Setja upp eigin Git eða Backup miðlara.  
+* Nota GitHub [How to Git with Unity](https://thoughtbot.com/blog/how-to-git-with-unity)
 
 ## Forritunarumhverfi og ritlar
 * Visual Studio IDE kemur með þegar Unity er sett upp og er með Unity og C# stuðning
