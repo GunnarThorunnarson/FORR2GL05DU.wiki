@@ -51,15 +51,6 @@
 1. Nota GitHub [How to Git with Unity](https://thoughtbot.com/blog/how-to-git-with-unity)
 1. Setja upp eigin Git eða Backup miðlara.  
 
-### Builds, export og releases
-
-* [How to BUILD / EXPORT your Game in Unity (Windows | Mac | WebGL)](https://www.youtube.com/watch?v=7nxKAtxGSn8)
-* [Building and running a WebGL project](https://docs.unity3d.com/Manual/webgl-building.html)
-<!--
-* [GitHub Release ()]()
-* [GitHub Pages]()
--->
-
 
 ### Forritunarumhverfi og ritlar
 
