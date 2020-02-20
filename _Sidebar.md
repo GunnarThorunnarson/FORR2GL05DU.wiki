@@ -12,7 +12,7 @@
 #### Unity
 * [Uppsetning]()
 * [Vinnuumhverfi]()
-* [Unity gluggar og umhverfi](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Umhverfi)
+* [Gluggar og tól](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Umhverfi)
 * [Leikjagerð](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Leikjager%C3%B0-%C3%AD-Unity)
 * [Skriftur](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Skriftur)
 
