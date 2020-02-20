@@ -56,9 +56,3 @@
 
    * Visual Studio IDE kemur með þegar Unity er sett upp og er með Unity og C# stuðning
    * [VS Code og Unity stuðningur](https://code.visualstudio.com/docs/other/unity)
-
-### Github
-
-* [Markdown](https://guides.github.com/features/mastering-markdown/)
-* [About wikis](https://help.github.com/en/articles/about-wikis)
-* [Creating releases in Github](https://help.github.com/en/github/administering-a-repository/creating-releases)
