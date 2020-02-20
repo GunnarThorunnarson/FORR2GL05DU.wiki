@@ -1,8 +1,6 @@
-
 ### Unity Leikjavélin
-
 * [Game engines — how do they work?](https://unity3d.com/what-is-a-game-engine#getstartedpage)
-* [Script lifecycle overview](https://docs.unity3d.com/Manual/ExecutionOrder.html)
+* _[Script lifecycle overview](https://docs.unity3d.com/Manual/ExecutionOrder.html)_
 
 
 ### Unity gluggar og tól
