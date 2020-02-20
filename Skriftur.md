@@ -12,11 +12,11 @@
 
 <!-- 
 * [How to program in C#, Brackeys](https://www.youtube.com/playlist?list=PLPV2KyIb3jR6ZkG8gZwJYSjnXxmfPAl51)
--->
+
 
 #### Ýmsar skriftur
 * [Að hreyfa character - CharController.cs](https://github.com/GunnarThorunnarson/FORR2GL05DU/blob/master/skriftur/CharController.cs)
-
+-->
 <br><br>  _í vinnslu_
 
 
