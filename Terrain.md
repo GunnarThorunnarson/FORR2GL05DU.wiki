@@ -11,5 +11,3 @@
 1. [Making A Terrain In Unity - Beginners Tutorial - HD, tónlist ekkert tal (16 mín)](https://www.youtube.com/watch?v=OShNQaiWz2Y)
 1. [(Gamalt) Adding terrain, trees and water prefabs to your game (20 mín)](https://www.youtube.com/watch?v=OD88_KGYXbg)
 1. [(Unity 2019) Brackeys: How to make Terrain in Unity! grunnatriðin (14 mín) ](https://www.youtube.com/watch?v=MWQv2Bagwgk)
-
-<br> Í vinnslu, meira væntanlegt
