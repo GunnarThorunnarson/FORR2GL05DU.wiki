@@ -5,7 +5,7 @@
 
 ### Unity gluggar og tól
 
-1. [Unity Manual: Learning the interface (yfirlit](https://docs.unity3d.com/2018.4/Documentation/Manual/LearningtheInterface.html)
+1. [Unity Manual: Learning the interface (yfirlit)](https://docs.unity3d.com/2018.4/Documentation/Manual/LearningtheInterface.html)
 
 1. Í Unity editor -> Learn -> Basic [Interactive walkthroughs tutorials](https://learn.unity.com/tutorial/interactive-tutorials-introductory-lessons)
 
