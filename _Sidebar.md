@@ -2,7 +2,7 @@
 
 #### Verkefni
 * [Verkefni 1](https://github.com/GunnarThorunnarson/FORR2GL05DU/blob/master/verkefni/V1.md)
-* [Verkefni 2](https://github.com/GunnarThorunnarson/FORR2GL05DU/blob/master/verkefni/V2V2020.pdf)
+* [Verkefni 2](https://github.com/GunnarThorunnarson/FORR2GL05DU/blob/master/verkefni/V2.md)
 * [Verkefni 3](https://github.com/GunnarThorunnarson/FORR2GL05DU/blob/master/verkefni/V3.md)
 
 #### Unity
