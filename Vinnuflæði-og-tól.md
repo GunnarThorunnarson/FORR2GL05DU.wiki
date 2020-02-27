@@ -7,7 +7,7 @@
 -->
 
 ## Að vista Unity project (version control og backup)
-1. Unity Collaborate (25GB frítt) sem er hluti af [Unity Team](https://unity3d.com/get-teams?_ga=2.113519236.2065730960.1578994954-572713183.1575837559) 
+1. Unity Collaborate sem er hluti af [Unity Team](https://unity3d.com/get-teams?_ga=2.113519236.2065730960.1578994954-572713183.1575837559) 
    * [Unity Manual: Unity Collaborate](https://docs.unity3d.com/2018.4/Documentation/Manual/UnityCollaborate.html)
 1. _Github [How to Git with Unity](https://thoughtbot.com/blog/how-to-git-with-unity)_
 
