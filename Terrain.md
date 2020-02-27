@@ -1,5 +1,5 @@
 ## Terrain Engine
-Sýnidæmi (án kóða skýringa): 3D Game Kit: https://youtu.be/qsU4nM0L_n0
+Sýnidæmi: 3DGameKit: https://youtu.be/qsU4nM0L_n0
 
 ## Terrain Tutorials
 1. [Unity Manual: Terrain Engine](https://docs.unity3d.com/2018.4/Documentation/Manual/script-Terrain.html)
