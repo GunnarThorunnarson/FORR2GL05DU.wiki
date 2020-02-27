@@ -1,4 +1,4 @@
-## Grunnatriðin í leikjagerð (e. gameplay) 
+### Grunnatriðin í leikjagerð (e. gameplay) 
 
 * [User Manual: Creating Gameplay](https://docs.unity3d.com/2018.4/Documentation/Manual/CreatingGameplay.html)
 * [Essential Unity Concepts; Game objects, prefabs, tags, layers (15 mín)](https://learn.unity.com/tutorial/essential-unity-concepts#)
