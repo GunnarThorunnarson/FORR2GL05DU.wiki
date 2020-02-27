@@ -8,7 +8,7 @@
 #### Unity
 * [Uppsetning](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Uppsetning)
 * [Vinnuuflæði](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Vinnufl%C3%A6%C3%B0i-og-t%C3%B3l)
-* [Unity umhverfið](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Unity-umhverfi)
+* [Umhverfi og gluggar](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Unity-umhverfi)
 * [Leikjagerð](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Leikjager%C3%B0-%C3%AD-Unity)
 * [C#](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/C%23)
 * [Assets](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Assets)
