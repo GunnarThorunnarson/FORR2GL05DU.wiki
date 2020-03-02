@@ -13,19 +13,17 @@
 * [C#](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/C%23)
 * [Assets](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Assets)
 * [Terrain](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Terrain)
+* [Lighting](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Lighting)
+
 <!--
-[Graphics]
-  * [Terrain]()
-  * [Lighting]()
   * [Cameras]()
   * [Materials, Shaders & Texture]()
-* [Audio]() 
+  * [Audio]() 
+  * [Navigation and Pathfinding]()
+  * [FPC]
+  * UI
 
 * 2D: 2D Sorting, Sprites, Tilempa 
 * Timeline and Animation
-* UI
-* [FPC]
-* [Navigation and Pathfinding]()
-
 -->
 
