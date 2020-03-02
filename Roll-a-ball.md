@@ -1,5 +1,6 @@
 ## Roll-a-ball (1:25 klst)
-https://learn.unity.com/project/roll-a-ball-tutorial?courseId=5c61706dedbc2a324a9b022d
+* [Tutorial](https://learn.unity.com/project/roll-a-ball-tutorial?courseId=5c61706dedbc2a324a9b022d)
+* [Roll-a-ball kóði](https://github.com/GunnarThorunnarson/FORR2GL05DU/tree/master/skriftur/roll-a-ball)
 
 Tutorial með kóða þar sem þú býrð til leik þar sem þú stýrir bolta sem snýst með lyklaborði um plane þar sem þú getur safnað peningum sem snúast um sjáft sig. Í leiknum er skorteljari og textaskilaboð "Game Over" þegar ákv. fjölda peninga er náð.
 
