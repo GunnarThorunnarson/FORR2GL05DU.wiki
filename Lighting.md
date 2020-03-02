@@ -1,5 +1,3 @@
-## Ljós
-
 ### Ljós í Unity Manual
 * [Lights (manual)](https://docs.unity3d.com/2018.4/Documentation/Manual/Lights.html?_ga=2.70847251.268304694.1551255597-552053047.1538488564)
 * [Lighting (manual)](https://docs.unity3d.com/Manual/LightingOverview.html)
