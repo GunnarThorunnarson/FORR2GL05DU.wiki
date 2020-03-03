@@ -61,7 +61,7 @@ Tutorial með kóða þar sem þú býrð til leik þar sem þú stýrir bolta s
       * Deactivate GameObject
       * Vinna með Transform
       * Spin, rotate Transform, fá cube hreyfingu með skriftu 
-      * Transform class, Translate vs Rotate aðgerðir  _(translate til að fá object á hreyfingu td. fram og aftur)_
+      * Transform class
       * [transform.Rotate](https://docs.unity3d.com/ScriptReference/Transform.Rotate.html) með Vector3 argument sem Euler angle
       * Time.deltatime
       * Prefabs
