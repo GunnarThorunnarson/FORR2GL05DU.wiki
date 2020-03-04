@@ -1,4 +1,4 @@
-# Navigation and Pathfinding
+
 [Unity Manual: Navigation and Pathfinding](https://docs.unity3d.com/Manual/Navigation.html)
 
 ## Tutorials
