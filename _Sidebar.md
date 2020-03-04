@@ -14,12 +14,11 @@
 * [Assets](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Assets)
 * [Terrain](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Terrain)
 * [Lighting](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Lighting)
-
+* [Navigation and Pathfinding](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Navigation-and-Pathfinding)
 <!--
   * [Cameras]()
   * [Materials, Shaders & Texture]()
   * [Audio]() 
-  * [Navigation and Pathfinding]()
   * [FPC]
   * UI
 
