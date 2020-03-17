@@ -1,9 +1,6 @@
 ### Microsoft Teams
 Kennslustundir fara fram rafrænt á Microsft Teams skv. stundatöflu fram að páskafríi.
 
-### Github
-[Námsefni og verkefni](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki)
-
 ### Discord Serverinn: Tækniskólinn - Tölvubraut – Unity
 
 1. Stofnaðu aðgang að Discord á https://discordapp.com/ (ef þú átt ekki þegar reikning) 
