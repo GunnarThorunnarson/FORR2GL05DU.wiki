@@ -1,4 +1,5 @@
 ### Efnisyfirlit
+* [Fjarnám og hjálp](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Fjarn%C3%A1m)
 
 #### Verkefni
 * [Verkefni 1](https://github.com/GunnarThorunnarson/FORR2GL05DU/blob/master/verkefni/V1.md)
@@ -22,7 +23,7 @@
   * [FPC]
   * UI
 
-* 2D: 2D Sorting, Sprites, Tilempa 
+* 2D: 2D Sorting, Sprites, Tilemaps 
 * Timeline and Animation
 -->
 
