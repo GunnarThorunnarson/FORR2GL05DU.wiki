@@ -1,7 +1,7 @@
 ### Microsoft Teams
 Kennslustundir fara fram rafrænt á Microsft Teams skv. stundatöflu fram að páskafríi.
 
-### Discord Serverinn: Tækniskólinn - Tölvubraut – Unity
+### Discord Server
 
 1. Stofnaðu aðgang að Discord á https://discordapp.com/ (ef þú átt ekki þegar reikning) 
    - notendanafn á að vera nafnið þitt (ekki gælunöfn)
