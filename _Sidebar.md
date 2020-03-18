@@ -5,6 +5,7 @@
 * [Verkefni 1](https://github.com/GunnarThorunnarson/FORR2GL05DU/blob/master/verkefni/V1.md)
 * [Verkefni 2](https://github.com/GunnarThorunnarson/FORR2GL05DU/blob/master/verkefni/V2.md)
 * [Verkefni 3](https://github.com/GunnarThorunnarson/FORR2GL05DU/blob/master/verkefni/V3.md)
+* [Verkefni 4](https://github.com/GunnarThorunnarson/FORR2GL05DU/blob/master/verkefni/V4.md)
 
 #### Unity
 * [Uppsetning](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Uppsetning)
@@ -17,12 +18,6 @@
 * [Lighting](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Lighting)
 * [Navigation and Pathfinding](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Navigation-and-Pathfinding)
 <!--
-  * [Cameras]()
-  * [Materials, Shaders & Texture]()
-  * [Audio]() 
-  * [FPC]
-  * UI
-
 * 2D: 2D Sorting, Sprites, Tilemaps 
 * Timeline and Animation
 -->
