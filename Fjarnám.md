@@ -15,9 +15,7 @@ Fyrir nemendur á Tölvubraut og hafa áhuga á Unity leikjaþróun.
 ### Hvernig er hægt er að deila Unity Projecti (eða skjá) til að fá aðstoð frá öðrum.
 
 * **Unity Team:** <br> 
-Í Collab í Unity er hægt að bjóða öðrum að sækja og vinna samtímis í projecti. 
-* [Leiðbeiningar (myndband)](https://www.youtube.com/watch?v=5x3aVznzQE4&feature=youtu.be&hd=1)
-* [Nánari upplýsingar](https://docs.unity3d.com/2018.4/Documentation/Manual/UnityCollaborateAddingTeammates.html)
+Í Collab í Unity er hægt að bjóða öðrum að sækja og vinna samtímis í projecti.[Leiðbeiningar (myndband)](https://www.youtube.com/watch?v=5x3aVznzQE4&feature=youtu.be&hd=1). Sjá einnig í [Unity Manual](https://docs.unity3d.com/2018.4/Documentation/Manual/UnityCollaborateAddingTeammates.html)
 
 * **Discord:** <br> 
 Að deila skjá (háð samþykki). Ef þið hafið sótt Discord appið (download) þá er hægt að deila skjá með öðrum, sjá nánar á Discord: Hjálp -> deila-skjá-leiðbeiningar
