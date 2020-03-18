@@ -4,16 +4,16 @@
 Nemendur geta fengið aðgang að [Unity student plan](https://store.unity.com/academic/unity-student) sem veitir ýmsis fríðindi t.d. frítt premium kennsluefni, aukið gagnamagn í collab (25GB), cloud builds möguleika osfrv.
 
 Skrefin til að fá Unity student Plan:
-    1. þú verður að geta skráð þig inn í skólanetfangið þitt og hafa gert það einu sinni: https://outlook.office.com/mail/
-    1. skráðu þig inn í Github reikninginn þinn og bættu við skólanetfanginu þínu í Profile -> Settings -> Emails. Þetta verðum við að gera af því að Unity notar Github til að sannreyna að þú sért alvöru nemandi.
-    1. farðu á [Github Student Developer Pack vefinn](https://education.github.com/students) og smelltu á "Get Benefits for student" sem veitir þér fullt af fríum hugbúnaði og efni.
-    1. hakaðu þar við student og notaðu skólanetfangið þitt, svaraðu education í textareitnum "How do you plan to use Github" og smelltu á submit.
-    1. farðu í skólanetfangið þitt, þar er að finna invitation tengil, smelltu á hann.
-    1. skráðu þig inn í Unity og náðu núna í Unity student plan https://store.unity.com/academic/unity-student og smelltu á "Sign up" og kláraðu málið.
+1. þú verður að geta skráð þig inn í skólanetfangið þitt og hafa gert það einu sinni: https://outlook.office.com/mail/
+1. skráðu þig inn í Github reikninginn þinn og bættu við skólanetfanginu þínu í Profile -> Settings -> Emails. Þetta verðum við að gera af því að Unity notar Github til að sannreyna að þú sért alvöru nemandi.
+1. farðu á [Github Student Developer Pack vefinn](https://education.github.com/students) og smelltu á "Get Benefits for student" sem veitir þér fullt af fríum hugbúnaði og efni.
+1. hakaðu þar við student og notaðu skólanetfangið þitt, svaraðu education í textareitnum "How do you plan to use Github" og smelltu á submit.
+1. farðu í skólanetfangið þitt, þar er að finna invitation tengil, smelltu á hann.
+1. skráðu þig inn í Unity og náðu núna í Unity student plan https://store.unity.com/academic/unity-student og smelltu á "Sign up" og kláraðu málið.
 
 ### Unity Collaborate
 1.[Unity Collaborate (manual)](https://docs.unity3d.com/2018.4/Documentation/Manual/UnityCollaborate.html)
-1. 
+
 
 ## Forritunarumhverfi og ritlar
 * Visual Studio IDE kemur með þegar Unity er sett upp og er með Unity og C# stuðning
