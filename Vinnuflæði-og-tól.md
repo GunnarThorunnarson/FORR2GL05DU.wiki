@@ -11,9 +11,10 @@ Skrefin til að fá Unity student Plan:
 1. farðu í skólanetfangið þitt, þar er að finna invitation tengil, smelltu á hann.
 1. skráðu þig inn í Unity og náðu núna í Unity student plan https://store.unity.com/academic/unity-student og smelltu á "Sign up" og kláraðu málið.
 
-### Unity Collaborate
-1.[Unity Collaborate (manual)](https://docs.unity3d.com/2018.4/Documentation/Manual/UnityCollaborate.html)
+### Unity Team og collaborate 
+[Unity Collaborate (manual)](https://docs.unity3d.com/2018.4/Documentation/Manual/UnityCollaborate.html)
 
+Í Collab í Unity er hægt að bjóða öðrum að sækja og vinna samtímis í projecti. Leiðbeiningar [myndband](https://www.youtube.com/watch?v=5x3aVznzQE4&feature=youtu.be&hd=1). Sjá einnig í [Unity Manual](https://docs.unity3d.com/2018.4/Documentation/Manual/UnityCollaborateAddingTeammates.html)
 
 ## Forritunarumhverfi og ritlar
 * Visual Studio IDE kemur með þegar Unity er sett upp og er með Unity og C# stuðning
