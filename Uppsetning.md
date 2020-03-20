@@ -1,4 +1,5 @@
 ### Að setja upp Unity _(fartölv/heimatölva)_
+Góðar leibeiningar: [kennslumyndband](https://learn.unity.com/tutorial/lesson-0-1-install-unity-software?courseId=5cf96c41edbc2a2ca6e8810f&projectId=5d0921d5edbc2a001fca4661#5d1cb96eedbc2a001fcb3e93)
 
 1. [Unity Manual: Getting Started](https://docs.unity3d.com/2018.4/Documentation/Manual/UnityBasics.html)
 
