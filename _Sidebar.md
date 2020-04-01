@@ -6,6 +6,7 @@
 * [Verkefni 2](https://github.com/GunnarThorunnarson/FORR2GL05DU/blob/master/verkefni/V2.md)
 * [Verkefni 3](https://github.com/GunnarThorunnarson/FORR2GL05DU/blob/master/verkefni/V3.md)
 * [Verkefni 4](https://github.com/GunnarThorunnarson/FORR2GL05DU/blob/master/verkefni/V4.md)
+* [Verkefni 5](https://github.com/GunnarThorunnarson/FORR2GL05DU/blob/master/verkefni/V5.md)
 
 #### Unity
 * [Uppsetning](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Uppsetning)
