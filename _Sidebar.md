@@ -19,7 +19,6 @@
 * [Lighting](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Lighting)
 * [Navigation and Pathfinding](https://github.com/GunnarThorunnarson/FORR2GL05DU/wiki/Navigation-and-Pathfinding)
 <!--
-* 2D: 2D Sorting, Sprites, Tilemaps 
-* Timeline and Animation
+* 2D: 2D Sorting, Sprites, Tilemaps, Timeline and Animation
 -->
 
