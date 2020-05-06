@@ -16,5 +16,3 @@
 * [3D Game Kit, tilbúinn leikur 4GB (innbyggður tutorial)](https://learn.unity.com/tutorial/quick-start#)
 * [John Lemon's Haunted Jaunt: 3D Beginner, skriflegar skýringar (5:30 klst)](https://learn.unity.com/project/john-lemon-s-haunted-jaunt-3d-beginner?_ga=2.255092872.1406170498.1582669174-572713183.1575837559)
 
-### 2D leikjagerð
-(væntanlegt)
